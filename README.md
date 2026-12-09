@@ -112,6 +112,7 @@ The ultimate goal is simple: to make combat in Arma 3 more realistic, dynamic, a
 - **VEHICLE AI** – [PROTOCOL AI ARMORED FORCE](https://steamcommunity.com/sharedfiles/filedetails/?id=3822504009)
 - **AI JAMMING** – [PROTOCOL AI JAMMING](https://steamcommunity.com/sharedfiles/filedetails/?id=3824564775)
 - **AIRCRAFT AI** – [PROTOCOL AI AIRCRAFT - BOMBS & ROCKETS](https://steamcommunity.com/sharedfiles/filedetails/?id=3828285847)
+- **AI ANIMATIONS** – [PROTOCOL AI TACTICAL ANIMATIONS](https://steamcommunity.com/sharedfiles/filedetails/?id=3840520421)
 
 
 # Links
